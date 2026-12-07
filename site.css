@@ -786,3 +786,16 @@ ul, ol { margin: 0; padding: 0; }
 @media (max-width: 860px) { .cert-grid { grid-template-columns: 1fr; gap: 32px; } .cert-band { padding: 56px 0 64px; } }
 .cert-band .btn-line { border-color: rgba(255,255,255,0.5); color: #fff; }
 .cert-band .btn-line:hover { background: rgba(255,255,255,0.08); }
+
+/* 官網首頁：首屏證書橫幅（導覽列正下方） */
+.cert-strip { background: linear-gradient(90deg, #0b1d3a, #14325f 50%, #0b1d3a); border-bottom: 1px solid rgba(255,214,10,.35); color: #f5f5f7; }
+.cert-strip-in { max-width: var(--wrap); margin: 0 auto; padding: 12px 22px; display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
+.cert-strip img { display: block; width: 92px; height: auto; border-radius: 6px; border: 1.5px solid #f1c94d; cursor: zoom-in;
+  box-shadow: 0 0 0 2px rgba(255,214,10,.35), 0 0 16px 3px rgba(255,214,10,.65); animation: certGlow 2.8s ease-in-out infinite; }
+.cert-strip-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cert-strip-txt b { font-size: clamp(1rem, 1.9vw, 1.25rem); font-weight: 700; color: #fff; }
+.cert-strip-txt b span { color: var(--y); }
+.cert-strip-txt small { font-size: clamp(.8rem, 1.2vw, .92rem); color: #c7d2e4; }
+.cert-strip .btn { min-height: 38px; padding: 6px 16px; font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { .cert-strip img { animation: none; } }
+@media (max-width: 640px) { .cert-strip-in { flex-wrap: nowrap; justify-content: flex-start; gap: 12px; padding: 10px 16px; } .cert-strip img { width: 72px; flex: 0 0 72px; } .cert-strip .btn { display: none; } }
