@@ -783,3 +783,22 @@ ul, ol { margin: 0; padding: 0; }
   .hero-dm .hero-dm-pair img.feature { order: -1; }
   .hero-cap { text-align: center; }
 }
+
+/* 官網首頁：三大亮點（文字下方） */
+.hero-hl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0 6px; }
+.hero-hl > div { border-radius: 14px; padding: 14px 8px 12px; text-align: center; color: #fff; border: 1.5px solid rgba(255,255,255,.35); box-shadow: 0 6px 20px rgba(0,0,0,.3); }
+.hero-hl .e { display: block; font-size: 30px; line-height: 1; margin-bottom: 6px; }
+.hero-hl b { display: block; font-size: clamp(14px, 1.5vw, 17px); font-weight: 800; line-height: 1.35; }
+.hero-hl small { display: block; margin-top: 4px; font-size: 12.5px; opacity: .92; font-weight: 500; }
+.hero-hl .hl1 { background: linear-gradient(150deg, #C9741E, #8E4A0E); }
+.hero-hl .hl2 { background: linear-gradient(150deg, #0F9CC4, #0A5E7C); }
+.hero-hl .hl3 { background: linear-gradient(150deg, #E0402F, #A5201A); }
+@media (max-width: 560px) {
+  .hero-hl { grid-template-columns: 1fr; gap: 8px; }
+  .hero-hl > div { display: grid; grid-template-columns: 44px 1fr; align-items: center; text-align: left; padding: 10px 14px; column-gap: 10px; }
+  .hero-hl .e { grid-row: 1 / 3; font-size: 28px; margin: 0; text-align: center; }
+  .hero-hl b br { display: none; }
+  .hero-hl b { font-size: 16px; } .hero-hl small { margin-top: 1px; }
+}
+.hero-hl-t { margin: 22px 0 0; color: var(--y); font-weight: 900; font-size: 17px; letter-spacing: .12em; }
+.hero-hl-t + .hero-hl { margin-top: 8px; }
