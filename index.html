@@ -26,7 +26,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-512.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=20261207b">
+<link rel="stylesheet" href="site.css?v=20261207e">
 <!-- 舊版單頁首頁的錨點（#faq、#visit…）轉到新的分頁，避免外部舊連結失效 -->
 <script>(function(){var m={about:'about.html#about',story:'about.html#story',teachers:'about.html#teachers',achievements:'about.html#honor','ai-systems':'ai.html',camps:'info.html#camps',visit:'info.html#visit',faq:'info.html#faq',courses:'code.html#courses',dm:'code.html#dm',drone:'drone.html','drone-courses':'drone.html','course-cert':'drone.html#cert','course-comp':'drone.html#comp'};var h=location.hash.slice(1);if(m[h])location.replace(m[h]);})();</script>
 <script type="application/ld+json">
@@ -105,36 +105,22 @@
   </div>
 </nav>
 <main>
-<!-- 首屏證書橫幅：點縮圖放大；完整說明見下方 #cert -->
-<aside class="cert-strip" aria-label="結業證書">
-  <div class="cert-strip-in">
-    <img class="zoom" src="https://greenmail1011.github.io/camp2027/img/cert-800.jpg" srcset="https://greenmail1011.github.io/camp2027/img/cert-800.jpg 800w, https://greenmail1011.github.io/camp2027/img/cert-1400.jpg 1400w" sizes="92px" width="92" height="65" fetchpriority="high"
-         alt="結業證書示意" data-cap="2027 AI創客無人機冬令營 結業證書（示意）">
-    <div class="cert-strip-txt">
-      <b>🏅 完成冬令營，獲頒<span>聯合結業證書</span></b>
-      <small>國立陽明交通大學人工智慧專責辦公室 × 新竹市無人機創新科技協會 聯合頒發（圖為證書示意，點圖放大）</small>
-    </div>
-    <a class="btn btn-y" href="#cert">看證書 ↓</a>
-  </div>
-</aside>
 <!-- HERO：2027 冬令營主打。詳細內容只維護在冬令營網頁 https://greenmail1011.github.io/camp2027/ -->
 <section class="hero bg-black" id="top">
   <div class="wrap hero-grid">
     <div>
       <p class="hero-badge">2027 寒假限定・五日營隊・招生中</p>
       <h1 class="display">2027 <span class="y">AI創客</span><br>無人機冬令營</h1>
-      <p class="hero-desc">親手組裝遙控 × AI 輔助生成程式自動飛行。1/25（一）～ 1/29（五）在陽明交大光復校區，最後兩天進入<strong>國際規格無人機足球競技場</strong>實戰。前 30 位報名繳費贈千元 <strong>STEAM 飛行套件</strong>。</p>
+      <figure class="hero-cert-fig">
+        <img class="zoom" src="https://greenmail1011.github.io/camp2027/img/cert-800.jpg" srcset="https://greenmail1011.github.io/camp2027/img/cert-800.jpg 800w, https://greenmail1011.github.io/camp2027/img/cert-1400.jpg 1400w" sizes="(min-width: 900px) 500px, 92vw" width="800" height="564" fetchpriority="high"
+             alt="結業證書示意：國立陽明交通大學人工智慧專責辦公室與新竹市無人機創新科技協會聯合頒發" data-cap="2027 AI創客無人機冬令營 結業證書（示意）｜國立陽明交通大學人工智慧專責辦公室 × 新竹市無人機創新科技協會 聯合頒發">
+      </figure>
       <div class="btns">
         <a class="btn btn-y" href="https://greenmail1011.github.io/camp2027/register.html" target="_blank" rel="noopener">立即報名 ↗</a>
         <a class="btn btn-line" href="https://greenmail1011.github.io/camp2027/" target="_blank" rel="noopener">看營隊介紹 ↗</a>
         <a class="btn btn-line" href="https://greenmail1011.github.io/camp2027/#signup" target="_blank" rel="noopener">費用與早鳥優惠 ↗</a>
       </div>
-      <div class="stats">
-        <div class="stat"><div class="stat-n">1/25<small>–29</small></div><div class="stat-l">寒假五日營隊</div></div>
-        <div class="stat"><div class="stat-n">30<small>小時</small></div><div class="stat-l">每日 09:00–16:00</div></div>
-        <div class="stat"><div class="stat-n">小三<small>以上</small></div><div class="stat-l">國小 3 年級起・無經驗可</div></div>
-        <div class="stat"><div class="stat-n">前 30<small>位</small></div><div class="stat-l">贈千元 STEAM 飛行套件</div></div>
-      </div>
+      <p class="hero-desc">親手組裝遙控 × AI 輔助生成程式自動飛行。1/25（一）～ 1/29（五）在陽明交大光復校區，最後兩天進入<strong>國際規格無人機足球競技場</strong>實戰。前 30 位報名繳費贈千元 <strong>STEAM 飛行套件</strong>。</p>
       <p class="hero-co">富志科技｜未來斑馬 AI 創新學苑・新竹 AI 無人機 × 程式邏輯 × AI 素養　<a href="about.html">認識我們 →</a></p>
     </div>
     <div class="hero-dm">
@@ -143,26 +129,6 @@
            alt="2027 AI創客無人機冬令營 海報：無人機足球，親手組裝、AI 輔助生成程式、熱血開戰" data-cap="2027 AI創客無人機冬令營 海報">
       <p class="hero-cap">點擊海報放大查看｜<a href="https://greenmail1011.github.io/camp2027/" target="_blank" rel="noopener">完整營隊介紹 ↗</a></p>
     </div>
-  </div>
-</section>
-
-<!-- 閃亮結業證書：圖檔維護在冬令營網站 https://greenmail1011.github.io/camp2027/img/ -->
-<section class="cert-band" id="cert" aria-labelledby="cert-t">
-  <div class="wrap cert-grid">
-    <div class="cert-copy">
-      <p class="cert-badge">營隊結業</p>
-      <h2 id="cert-t">完成營隊，獲頒<br><span class="y">聯合結業證書</span></h2>
-      <p>由<strong>國立陽明交通大學人工智慧專責辦公室</strong> × <strong>新竹市無人機創新科技協會</strong>聯合頒發。從親手組裝、遙控飛行，到透過 AI 輔助生成程式讓無人機完成任務，為孩子留下獨一無二的自主學習歷程。</p>
-      <div class="btns">
-        <a class="btn btn-y" href="https://greenmail1011.github.io/camp2027/register.html" target="_blank" rel="noopener">立即報名 ↗</a>
-        <a class="btn btn-line" href="https://greenmail1011.github.io/camp2027/#signup" target="_blank" rel="noopener">費用與早鳥優惠 ↗</a>
-      </div>
-    </div>
-    <figure class="cert-glow">
-      <img class="zoom" src="https://greenmail1011.github.io/camp2027/img/cert-800.jpg" srcset="https://greenmail1011.github.io/camp2027/img/cert-800.jpg 800w, https://greenmail1011.github.io/camp2027/img/cert-1400.jpg 1400w" sizes="(min-width: 860px) 640px, 92vw" width="800" height="564" loading="lazy" decoding="async"
-           alt="結業證書示意：國立陽明交通大學人工智慧專責辦公室與新竹市無人機創新科技協會聯合頒發" data-cap="2027 AI創客無人機冬令營 結業證書（示意）">
-      <figcaption>結業證書示意（點擊放大）</figcaption>
-    </figure>
   </div>
 </section>
 
