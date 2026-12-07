@@ -802,3 +802,5 @@ ul, ol { margin: 0; padding: 0; }
 }
 .hero-hl-t { margin: 22px 0 0; color: var(--y); font-weight: 900; font-size: 17px; letter-spacing: .12em; }
 .hero-hl-t + .hero-hl { margin-top: 8px; }
+.hero-hl .e svg { width: 34px; height: 34px; display: inline-block; }
+@media (max-width: 560px) { .hero-hl .e svg { width: 28px; height: 28px; } }
