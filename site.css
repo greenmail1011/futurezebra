@@ -763,3 +763,26 @@ ul, ol { margin: 0; padding: 0; }
 .play-live .play-caps { height: 44%; background: linear-gradient(var(--navy) 72%, rgba(11,29,58,0)); }
 .play-live .play-hint { color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.7); }
 @media (max-width: 760px) { .play-live .live-stage iframe { top: 26%; } .play-live .play-caps { height: 50%; } }
+
+/* 官網首頁：閃亮結業證書 */
+.cert-band { background: linear-gradient(180deg, var(--navy) 0%, #10264b 100%); color: #f5f5f7; padding: 72px 0 84px; border-top: 1px solid rgba(255,214,10,.18); }
+.cert-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: center; }
+.cert-copy .cert-badge { margin-top: 0; color: var(--y); font-weight: 700; font-size: 15px; letter-spacing: .03em; }
+.cert-copy h2 { margin-top: 12px; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.18; font-weight: 700; letter-spacing: -0.01em; }
+.cert-copy h2 .y { color: var(--y); }
+.cert-copy p { margin-top: 18px; color: #d2d2d7; line-height: 1.8; font-size: clamp(1rem, 1.4vw, 1.15rem); }
+.cert-copy p strong { color: #fff; }
+.cert-copy .btns { margin-top: 28px; }
+.cert-glow { margin: 0; padding: 8px; border-radius: 20px; background: #fffaf0; border: 2px solid #f1c94d;
+  box-shadow: 0 0 0 4px rgba(255,214,10,.32), 0 0 28px 6px rgba(255,214,10,.55), 0 0 80px 18px rgba(255,214,10,.22);
+  animation: certGlow 2.8s ease-in-out infinite; }
+.cert-glow img { display: block; width: 100%; height: auto; border-radius: 12px; cursor: zoom-in; }
+.cert-glow figcaption { text-align: center; color: #3b3b3f; font-size: 13px; padding: 10px 6px 4px; }
+@keyframes certGlow {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(255,214,10,.28), 0 0 22px 4px rgba(255,214,10,.42), 0 0 60px 12px rgba(255,214,10,.16); }
+  50% { box-shadow: 0 0 0 5px rgba(255,214,10,.55), 0 0 40px 12px rgba(255,214,10,.82), 0 0 110px 28px rgba(255,214,10,.34); }
+}
+@media (prefers-reduced-motion: reduce) { .cert-glow { animation: none; } }
+@media (max-width: 860px) { .cert-grid { grid-template-columns: 1fr; gap: 32px; } .cert-band { padding: 56px 0 64px; } }
+.cert-band .btn-line { border-color: rgba(255,255,255,0.5); color: #fff; }
+.cert-band .btn-line:hover { background: rgba(255,255,255,0.08); }
